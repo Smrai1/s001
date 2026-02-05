@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nepal Election Information Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Mobile Menu Button -->
+    <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <!-- Sidebar Menu -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h3><i class="fas fa-vote-yea"></i> Menu</h3>
+            <button class="close-sidebar" id="closeSidebar">&times;</button>
+        </div>
+        <div class="sidebar-links">
+            <a href="#home"><i class="fas fa-home"></i> Home</a>
+            <a href="#upcoming"><i class="fas fa-calendar-star"></i> Election 2083</a>
+            <a href="#parties"><i class="fas fa-landmark"></i> Political Parties</a>
+            <a href="#voting-guide"><i class="fas fa-person-booth"></i> Voting Guide</a>
+            <a href="#quiz"><i class="fas fa-gamepad"></i> Quiz Game</a>
+            <a href="#provinces"><i class="fas fa-map"></i> Provinces Map</a>
+            <a href="#leaders"><i class="fas fa-users"></i> Political Leaders</a>
+        </div>
+        <div class="sidebar-footer">
+            <p><i class="fas fa-info-circle"></i> Class 11 ICT Project</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="logo-section">
+                <img src="https://i.postimg.cc/wBtKT2H1/Election.png" alt="Election Commission Nepal" class="main-logo">
+                <div class="logo-text">
+                    <h1>Nepal Election Information Portal</h1>
+                    <p class="tagline">Your Vote, Your Voice, Your Future</p>
+                </div>
+            </div>
+            
+            <div class="quote-box">
+                <i class="fas fa-quote-left"></i>
+                <p class="quote">"सुनिश्चित मतदान, सुनिश्चित भविष्य" (Secure Voting, Secure Future)</p>
+                <p class="quote-author">– Election Commission Nepal</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="container">
+            <a href="#home" class="active"><i class="fas fa-home"></i> Home</a>
+            <a href="#upcoming"><i class="fas fa-calendar-star"></i> Election 2083</a>
+            <a href="#parties"><i class="fas fa-landmark"></i> Parties</a>
+            <a href="#voting-guide"><i class="fas fa-person-booth"></i> Voting Guide</a>
+            <a href="#quiz"><i class="fas fa-gamepad"></i> Quiz Game</a>
+            <a href="#provinces"><i class="fas fa-map"></i> Provinces</a>
+            <a href="#leaders"><i class="fas fa-users"></i> Leaders</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Home Section -->
+        <section id="home" class="intro-section">
+            <h2><i class="fas fa-flag-nepal"></i> नेपालको लोकतान्त्रिक पोर्टलमा स्वागत छ</h2>
+            <p>Welcome to Nepal's democratic portal. Learn about elections, voting process, political parties, and democratic values.</p>
+        </section>
+
+        <!-- Upcoming Election 2083 -->
+        <section id="upcoming" class="upcoming-section">
+            <h2><i class="fas fa-calendar-star"></i> Upcoming Election 2083 (2026 AD)</h2>
+            
+            <div class="election-info">
+                <div class="info-card">
+                    <i class="fas fa-info-circle"></i>
+                    <h3>Why Elections Are Important</h3>
+                    <p>Elections in Nepal are held to choose representatives for federal, provincial, and local governments. The next major election is expected in 2083 BS (2026 AD).</p>
+                </div>
+                
+                <div class="info-card">
+                    <i class="fas fa-clipboard-check"></i>
+                    <h3>Election Commission Nepal</h3>
+                    <p>The Election Commission of Nepal organizes all elections. They ensure free, fair, and credible elections across the country.</p>
+                </div>
+                
+                <div class="info-card">
+                    <i class="fas fa-users"></i>
+                    <h3>Voter Information</h3>
+                    <p>All Nepali citizens aged 18+ can vote. Check voter registration at local election office. Bring citizenship certificate to vote.</p>
+                </div>
+            </div>
+            
+            <div class="election-check">
+                <h4><i class="fas fa-list-check"></i> Important Dates (Tentative):</h4>
+                <ul>
+                    <li><i class="fas fa-calendar"></i> Voter Registration: Before Ashoj 2083</li>
+                    <li><i class="fas fa-vote-yea"></i> Election Date: Expected Mangsir/Push 2083</li>
+                    <li><i class="fas fa-clock"></i> Voting Time: 7:00 AM to 5:00 PM</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Political Parties Section -->
+        <section id="parties" class="parties-section">
+            <h2><i class="fas fa-landmark"></i> Political Parties & Election Symbols</h2>
+            
+            <div class="parties-grid">
+                <div class="party-card">
+                    <img src="https://i.postimg.cc/MKYQZbKt/tree.png" alt="Nepali Congress">
+                    <h3>Nepali Congress</h3>
+                    <p class="symbol">Tree</p>
+                </div>
+                <div class="party-card">
+                    <img src="https://i.postimg.cc/bw3VntLW/OIP-(5).webp" alt="CPN-UML">
+                    <h3>CPN-UML</h3>
+                    <p class="symbol">Sun</p>
+                </div>
+                <div class="party-card">
+                    <img src="https://i.postimg.cc/029CCNzV/Hammer-and-Sickle.webp" alt="Maoist Centre">
+                    <h3>CPN (Maoist Centre)</h3>
+                    <p class="symbol">Hammer & Sickle</p>
+                </div>
+                <div class="party-card">
+                    <img src="https://i.postimg.cc/R00S1wm9/OIP-(6).webp" alt="RSP">
+                    <h3>Rastriya Swatantra Party</h3>
+                    <p class="symbol">Torch</p>
+                </div>
+                <div class="party-card">
+                    <img src="https://i.postimg.cc/DZZTshqw/OIP.webp" alt="RPP">
+                    <h3>Rastriya Prajatantra Party</h3>
+                    <p class="symbol">Plough</p>
+                </div>
+                <div class="party-card">
+                    <img src="https://i.postimg.cc/76gg3vwG/OIP-(1).webp" alt="JSP">
+                    <h3>Janata Samajwadi Party</h3>
+                    <p class="symbol">Elephant</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Provinces Map Section -->
+        <section id="provinces" class="map-section">
+            <h2><i class="fas fa-map"></i> Nepal: 7 Provinces Map</h2>
+            
+            <div class="map-container">
+                <div class="map-image">
+                    <img src="https://i.postimg.cc/qRgGndd4/map-of-nepal.jpg" alt="Map of Nepal">
+                </div>
+                
+                <div class="provinces-list">
+                    <h3>List of Provinces:</h3>
+                    <ul>
+                        <li><span>1</span> Province 1 (Koshi)</li>
+                        <li><span>2</span> Province 2 (Madhesh)</li>
+                        <li><span>3</span> Bagmati Province</li>
+                        <li><span>4</span> Gandaki Province</li>
+                        <li><span>5</span> Lumbini Province</li>
+                        <li><span>6</span> Karnali Province</li>
+                        <li><span>7</span> Sudurpashchim Province</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Political Leaders Section -->
+        <section id="leaders" class="leaders-section">
+            <h2><i class="fas fa-crown"></i> Great Political Leaders of Nepal</h2>
+            
+            <div class="leaders-grid">
+                <div class="leader-card">
+                    <div class="leader-img">
+                        <img src="https://i.postimg.cc/Hx9DR5Ng/ppp.webp" alt="Prithvi Narayan Shah">
+                    </div>
+                    <div class="leader-info">
+                        <h3>Prithvi Narayan Shah</h3>
+                        <p class="title">Founder of Modern Nepal</p>
+                        <p>Unified small kingdoms to create modern Nepal. Known as "Father of the Nation".</p>
+                    </div>
+                </div>
+                
+                <div class="leader-card">
+                    <div class="leader-img">
+                        <img src="https://i.postimg.cc/25Y0JJN6/bbb.jpg" alt="B.P. Koirala">
+                    </div>
+                    <div class="leader-info">
+                        <h3>B.P. Koirala</h3>
+                        <p class="title">First Elected Prime Minister</p>
+                        <p>First democratically elected PM of Nepal. Leader of Nepali Congress party.</p>
+                    </div>
+                </div>
+                
+                <div class="leader-card">
+                    <div class="leader-img">
+                        <img src="https://i.postimg.cc/MGtmLpYR/kkk.webp" alt="Pushpa Kamal Dahal">
+                    </div>
+                    <div class="leader-info">
+                        <h3>Pushpa Kamal Dahal</h3>
+                        <p class="title">Former Prime Minister</p>
+                        <p>Leader of CPN (Maoist Centre). Played key role in peace process.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Voting Guide Section -->
+        <section id="voting-guide" class="guide-section">
+            <h2><i class="fas fa-person-booth"></i> How to Vote in Nepal</h2>
+            
+            <div class="guide-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Check Registration</h3>
+                        <p>Verify your name in voter list. You need:</p>
+                        <ul>
+                            <li>Age 18+ years</li>
+                            <li>Nepali citizenship certificate</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Go to Polling Station</h3>
+                        <p>Visit your polling station on election day:</p>
+                        <ul>
+                            <li>Time: 7:00 AM to 5:00 PM</li>
+                            <li>Bring citizenship certificate</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Cast Your Vote</h3>
+                        <p>Inside voting booth:</p>
+                        <ul>
+                            <li>Receive ballot paper</li>
+                            <li>Mark your choice secretly</li>
+                            <li>Fold and drop in ballot box</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quiz Game Section -->
+        <section id="quiz" class="quiz-section">
+            <h2><i class="fas fa-gamepad"></i> Nepal Election Quiz Challenge</h2>
+            <p class="quiz-intro">Test your knowledge about Nepal's election system. 5 random questions from 20 questions.</p>
+            
+            <div class="quiz-container">
+                <div id="startScreen" class="quiz-screen active">
+                    <div class="quiz-start">
+                        <h3>Ready to Start Quiz?</h3>
+                        <p>Answer 5 questions about Nepal's election system. You have 15 seconds per question!</p>
+                        <div class="quiz-features">
+                            <div class="feature">
+                                <i class="fas fa-question-circle"></i>
+                                <span>5 Questions</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-clock"></i>
+                                <span>15s Timer</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-trophy"></i>
+                                <span>Score Points</span>
+                            </div>
+                        </div>
+                        <button id="startQuizBtn" class="quiz-btn">Start Quiz Now</button>
+                    </div>
+                </div>
+                
+                <div id="questionScreen" class="quiz-screen">
+                    <div class="quiz-header">
+                        <div class="timer">Time: <span id="timeLeft">15</span>s</div>
+                        <div class="question-count">Question <span id="currentQuestion">1</span>/5</div>
+                    </div>
+                    
+                    <div class="question-box">
+                        <h3 id="questionText">What is the minimum voting age in Nepal?</h3>
+                        
+                        <div class="options" id="optionsContainer">
+                            <!-- Options will be added by JavaScript -->
+                        </div>
+                        
+                        <div class="quiz-buttons">
+                            <button id="prevBtn" class="quiz-btn-small">Previous</button>
+                            <button id="nextBtn" class="quiz-btn-small">Next</button>
+                            <button id="submitQuizBtn" class="quiz-btn-submit">Submit Quiz</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="resultsScreen" class="quiz-screen">
+                    <div class="results">
+                        <h3>Quiz Completed!</h3>
+                        
+                        <div class="score-box">
+                            <div class="score-circle">
+                                <span id="scorePercent">0%</span>
+                            </div>
+                            
+                            <div class="score-details">
+                                <div class="score-row">
+                                    <span>Correct:</span>
+                                    <span id="correctCount">0</span>
+                                </div>
+                                <div class="score-row">
+                                    <span>Wrong:</span>
+                                    <span id="wrongCount">0</span>
+                                </div>
+                                <div class="score-row">
+                                    <span>Time Used:</span>
+                                    <span id="timeUsed">0s</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="result-message" id="resultMessage">
+                            <!-- Message will appear here -->
+                        </div>
+                        
+                        <button id="restartQuizBtn" class="quiz-btn">Try Again</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-vote-yea"></i>
+                    <h3>Nepal Election Info</h3>
+                    <p>Class 11 ICT Project</p>
+                </div>
+                
+                <div class="footer-info">
+                    <p><strong>Educational Purpose Only</strong></p>
+                    <p>This website is for educational information about Nepal's election system.</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>© 2025 Nepal Election Information Portal</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="quiz.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
